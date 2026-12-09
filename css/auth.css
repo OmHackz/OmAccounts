@@ -1,0 +1,191 @@
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+}
+
+.auth-brand {
+  position: relative;
+  display: none;
+  overflow: hidden;
+  background: var(--grad-primary);
+  color: #fff;
+  padding: var(--space-12);
+}
+
+.auth-brand-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+  margin: auto;
+}
+
+.auth-brand h1 {
+  margin: var(--space-6) 0;
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.auth-benefits {
+  display: grid;
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+}
+
+.auth-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.auth-form-area {
+  display: grid;
+  align-items: center;
+  padding: 96px 16px var(--space-8);
+}
+
+.auth-card {
+  width: min(520px, 100%);
+  margin-inline: auto;
+  padding: var(--space-6);
+  background: var(--surface);
+}
+
+.auth-logo-mobile {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: var(--space-6);
+  font-weight: 700;
+}
+
+.auth-switch {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.auth-switch a,
+.back-home {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: var(--space-4);
+}
+
+.password-strength {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.password-strength span {
+  height: 5px;
+  border-radius: var(--radius-pill);
+  background: var(--border);
+}
+
+.password-strength[data-score="1"] span:nth-child(-n+1),
+.password-strength[data-score="2"] span:nth-child(-n+2),
+.password-strength[data-score="3"] span:nth-child(-n+3),
+.password-strength[data-score="4"] span:nth-child(-n+4) {
+  background: var(--primary);
+}
+
+.strength-label {
+  color: var(--text-muted);
+  font-size: .75rem;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: var(--space-3) 0 var(--space-6);
+}
+
+.checkbox-row input {
+  accent-color: var(--primary);
+}
+
+.success-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 96px 16px 32px;
+}
+
+.success-card {
+  width: min(560px, 100%);
+  text-align: center;
+  padding: var(--space-8);
+}
+
+.check-wrap {
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto var(--space-6);
+  border-radius: 50%;
+  background: var(--surface-2);
+}
+
+.check-svg circle {
+  stroke: var(--success);
+  stroke-width: 4;
+  fill: none;
+  stroke-dasharray: 264;
+  stroke-dashoffset: 264;
+  animation: draw 1s var(--ease) forwards;
+}
+
+.check-svg path {
+  stroke: var(--success);
+  stroke-width: 5;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 70;
+  stroke-dashoffset: 70;
+  animation: draw 700ms 500ms var(--ease) forwards;
+}
+
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+.success-card .progress-track > span {
+  width: 0;
+  animation: success-progress 2s linear forwards;
+}
+
+@keyframes success-progress {
+  to { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .success-card .progress-track > span {
+    width: 100%;
+    animation: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .auth-shell {
+    grid-template-columns: minmax(420px, 42%) 1fr;
+  }
+  .auth-brand {
+    display: grid;
+  }
+  .auth-form-area {
+    padding: 96px var(--space-8) var(--space-8);
+  }
+  .auth-logo-mobile {
+    display: none;
+  }
+}

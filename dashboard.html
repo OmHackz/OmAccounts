@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="auth-pending">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#6366f1">
+  <meta name="description" content="Your OmAccounts dashboard.">
+  <title>Dashboard - OmAccounts</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="dashboard-shell">
+    <aside class="dashboard-sidebar" aria-label="Dashboard sidebar">
+      <a class="sidebar-logo" href="/dashboard"><span class="nav-logo-icon"><i class="fa-solid fa-shield-halved"></i></span>OmAccounts</a>
+      <nav class="sidebar-nav">
+        <a class="active" href="/dashboard"><i class="fa-solid fa-grid-2"></i> Overview</a>
+        <a href="/settings#profile"><i class="fa-solid fa-user"></i> Profile</a>
+        <a href="#apps"><i class="fa-solid fa-grid-2"></i> Apps</a>
+        <a href="/settings"><i class="fa-solid fa-gear"></i> Settings</a>
+        <button type="button" data-dashboard-logout><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+      </nav>
+      <button class="theme-slider" type="button" role="switch" aria-checked="false" aria-label="Dark mode" data-theme-switch>
+        <i class="fa-solid fa-sun" aria-hidden="true"></i><i class="fa-solid fa-moon" aria-hidden="true"></i><span class="theme-knob" aria-hidden="true"></span>
+      </button>
+    </aside>
+    <main id="main" class="dashboard-main">
+      <div class="dashboard-top">
+        <div><h1 id="dashboard-greeting">Loading...</h1><p class="muted" id="dashboard-date"></p></div>
+        <a class="btn btn-ghost" id="public-profile-link" href="/profile">View public profile</a>
+      </div>
+      <div class="dashboard-grid">
+        <div>
+          <div class="stat-grid">
+            <article class="card stat-card"><span class="muted">Member since</span><strong id="member-since">--</strong></article>
+            <article class="card stat-card"><span class="muted">Account age</span><strong id="account-age">--</strong></article>
+            <article class="card stat-card"><span class="muted">Last login</span><strong>Just now</strong></article>
+          </div>
+          <article class="card profile-summary" id="profile-summary">
+            <div class="skeleton avatar-md"></div><div><strong>Loading profile...</strong></div>
+          </article>
+        </div>
+        <aside class="card completeness-card">
+          <h2>Profile completeness</h2>
+          <div class="completeness-ring" id="completeness-ring"><span id="completeness-value">0%</span></div>
+          <ul id="completeness-checklist"></ul>
+        </aside>
+        <section class="apps-section" id="apps">
+          <h2>Connected apps</h2>
+          <div class="apps-grid" id="apps-grid">
+            <article class="app-card"><div class="skeleton app-skeleton-icon"></div><div class="skeleton app-skeleton-title"></div></article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <nav class="mobile-dashboard-nav" aria-label="Mobile dashboard navigation">
+    <a href="/dashboard"><i class="fa-solid fa-grid-2"></i><span>Overview</span></a>
+    <a href="/settings#profile"><i class="fa-solid fa-user"></i><span>Profile</span></a>
+    <a href="/settings"><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+    <button type="button" data-dashboard-logout><i class="fa-solid fa-right-from-bracket"></i><span>Logout</span></button>
+  </nav>
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

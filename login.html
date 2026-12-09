@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" class="auth-pending">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#6366f1">
+  <meta name="description" content="Sign in to OmAccounts.">
+  <title>Sign in to OmAccounts</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="navbar-root"></div>
+  <main id="main" class="auth-shell">
+    <section class="auth-brand">
+      <div class="auth-brand-inner">
+        <span class="badge"><i class="fa-solid fa-shield-halved"></i> OmAccounts</span>
+        <h1>Welcome back to your OmAccount.</h1>
+        <ul class="auth-benefits">
+          <li><i class="fa-solid fa-circle-check"></i> Sign in once</li>
+          <li><i class="fa-solid fa-globe"></i> Use every OmHackz app</li>
+          <li><i class="fa-solid fa-lock"></i> Keep your password private</li>
+        </ul>
+      </div>
+    </section>
+    <section class="auth-form-area">
+      <form class="auth-card card" id="login-form" novalidate>
+        <a class="auth-logo-mobile" href="/landing"><span class="nav-logo-icon"><i class="fa-solid fa-shield-halved"></i></span>OmAccounts</a>
+        <h1>Sign in</h1>
+        <div class="field">
+          <label for="identifier">Email or username</label>
+          <div class="input-wrap"><i class="input-icon fa-solid fa-user" aria-hidden="true"></i><input id="identifier" name="identifier" autocomplete="username" aria-describedby="identifier-error"></div>
+          <div class="field-error" id="identifier-error"></div>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap"><i class="input-icon fa-solid fa-lock" aria-hidden="true"></i><input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error"><button class="input-control password-eye" type="button" aria-label="Show password"><i class="fa-solid fa-eye"></i></button></div>
+          <div class="field-error" id="password-error"></div>
+        </div>
+        <label class="checkbox-row"><input type="checkbox" id="remember" name="remember"> Remember me</label>
+        <button class="btn btn-primary" id="login-submit" type="submit">Sign in</button>
+        <p class="auth-switch">New here? <a href="/register" id="register-link">Create an account</a></p>
+        <a class="back-home" href="/landing"><i class="fa-solid fa-arrow-left"></i> Back to home</a>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6366f1">
+  <meta name="description" content="OmAccounts gives you one secure account across every OmHackz app.">
+  <title>OmAccounts - One account. Every OmHackz app.</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="navbar-root"></div>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Single sign-on for omhackz.top</span>
+          <h1>One account. <span class="text-gradient">Every OmHackz app.</span></h1>
+          <p class="hero-subtitle">Create your OmAccount once and sign in to every app on omhackz.top. No more new passwords, no more new profiles.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/register">Get Started <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-ghost" href="/login">Login</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="gradient-orb"></div>
+          <div class="account-mock glass-card">
+            <div class="mock-user">
+              <span class="avatar avatar-md">OA</span>
+              <div><strong>Om Hackz</strong><br><span class="muted">@omhackz</span></div>
+            </div>
+            <hr>
+            <span class="badge"><i class="fa-solid fa-circle-check"></i> Connected to 4 apps</span>
+          </div>
+          <span class="mock-app one"><i class="fa-solid fa-note-sticky"></i></span>
+          <span class="mock-app two"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+          <span class="mock-app three"><i class="fa-solid fa-code"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section" id="about">
+      <div class="container section-grid reveal">
+        <div>
+          <span class="eyebrow">What is OmAccounts?</span>
+          <h2>One identity for the whole OmHackz ecosystem.</h2>
+        </div>
+        <div>
+          <p>OmAccounts is a centralized account for OmHackz apps. Create it once, keep one public profile, and move between connected services without making a separate account every time.</p>
+          <p>It uses a secure browser session and protected server APIs, so apps recognize you without handling your password.</p>
+        </div>
+      </div>
+      <div class="container diagram reveal" aria-label="You to OmAccounts to your apps">
+        <div class="diagram-box"><i class="fa-solid fa-user"></i><span>You</span></div>
+        <i class="fa-solid fa-arrow-right"></i>
+        <div class="diagram-box"><i class="fa-solid fa-shield-halved"></i><span>OmAccounts</span></div>
+        <i class="fa-solid fa-arrow-right"></i>
+        <div class="diagram-box"><i class="fa-solid fa-grid-2"></i><span>Your apps</span></div>
+      </div>
+    </section>
+
+    <section class="landing-section alt" id="how">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">How it works</span><h2>From signup to sign-in in four steps</h2></div>
+        <div class="steps-grid">
+          <article class="step-card reveal"><span class="step-number">1</span><h3>Create your account</h3><p>Choose a username, enter your email, and set a password.</p></article>
+          <article class="step-card reveal"><span class="step-number">2</span><h3>Confirm you're 13+</h3><p>Your birth date is checked once and is never shown publicly.</p></article>
+          <article class="step-card reveal"><span class="step-number">3</span><h3>Sign in once</h3><p>OmAccounts establishes one secure sign-in session.</p></article>
+          <article class="step-card reveal"><span class="step-number">4</span><h3>Use every app</h3><p>OmHackz subdomains recognize you automatically.</p></article>
+        </div>
+        <p class="muted reveal">Your browser keeps one secure sign-in cookie that every omhackz.top app can ask OmAccounts about, so you never log in twice.</p>
+      </div>
+    </section>
+
+    <section class="landing-section" id="features">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">Features</span><h2>Built for a simple, trusted sign-in</h2></div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-right-to-bracket"></i></span><h3>Single sign-on</h3><p>One sign-in across every OmHackz app.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-lock"></i></span><h3>Secure passwords</h3><p>Passwords are hashed before storage.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-id-card"></i></span><h3>Public profiles</h3><p>Share a clean profile at @yourusername.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-circle-half-stroke"></i></span><h3>Light & dark</h3><p>A comfortable theme that remembers your choice.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-network-wired"></i></span><h3>All subdomains</h3><p>Works across apps under omhackz.top.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon"><i class="fa-solid fa-user-shield"></i></span><h3>Privacy-first</h3><p>Email and birth date are never public.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section alt" id="developers">
+      <div class="container section-grid">
+        <div class="reveal">
+          <span class="eyebrow">For developers</span>
+          <h2>Add OmAccounts in five lines</h2>
+          <ul>
+            <li><strong>HttpOnly cookie</strong> keeps the signed session protected.</li>
+            <li><strong>CORS-locked API</strong> allows trusted OmHackz origins.</li>
+            <li><strong>One script</strong> gives apps the current user.</li>
+          </ul>
+        </div>
+        <div class="code-card reveal">
+          <button class="btn btn-icon copy-code" type="button" aria-label="Copy SDK example"><i class="fa-solid fa-copy"></i></button>
+<pre><code>&lt;script src="https://account.omhackz.top/js/omaccounts-sdk.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  OmAccounts.getUser().then(user =&gt; {
+    document.querySelector("#who").textContent =
+      user ? "Hi, " + user.displayName : "Please sign in";
+  });
+&lt;/script&gt;</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section" id="faq">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">FAQ</span><h2>Frequently asked questions</h2></div>
+        <div class="faq-list">
+          <article class="faq-item reveal"><button class="faq-question" type="button" aria-expanded="false"><span>What is OmAccounts?</span><i class="fa-solid fa-chevron-down"></i></button><div class="faq-panel">A single identity platform for apps on the OmHackz ecosystem.</div></article>
+          <article class="faq-item reveal"><button class="faq-question" type="button" aria-expanded="false"><span>Which apps can use it?</span><i class="fa-solid fa-chevron-down"></i></button><div class="faq-panel">Apps hosted on omhackz.top and its subdomains can use the SDK.</div></article>
+          <article class="faq-item reveal"><button class="faq-question" type="button" aria-expanded="false"><span>Why do you need my date of birth?</span><i class="fa-solid fa-chevron-down"></i></button><div class="faq-panel">OmAccounts requires users to be at least 13. It is never shown publicly.</div></article>
+          <article class="faq-item reveal"><button class="faq-question" type="button" aria-expanded="false"><span>Is my password safe?</span><i class="fa-solid fa-chevron-down"></i></button><div class="faq-panel">Passwords are hashed with bcrypt and are never returned by APIs.</div></article>
+          <article class="faq-item reveal"><button class="faq-question" type="button" aria-expanded="false"><span>Who can see my profile?</span><i class="fa-solid fa-chevron-down"></i></button><div class="faq-panel">Anyone can see your public profile fields. Email and birth date stay private.</div></article>
+          <article class="faq-item reveal"><button class="faq-question" type="button" aria-expanded="false"><span>Can I delete my account?</span><i class="fa-solid fa-chevron-down"></i></button><div class="faq-panel">Yes. Confirm your password and username in Settings to permanently delete it.</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section">
+      <div class="container">
+        <div class="final-cta reveal"><h2>Ready for one account?</h2><p>Create your OmAccount and start exploring.</p><a class="btn btn-ghost" href="/register">Create OmAccount</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="nav-logo" href="/landing"><span class="nav-logo-icon"><i class="fa-solid fa-shield-halved"></i></span><span class="nav-wordmark"><span>Om</span>Accounts</span></a><p>Made with ♥ by OmHackz</p></div>
+      <div><strong>Account</strong><br><a href="/login">Login</a><br><a href="/register">Register</a></div>
+      <div><strong>OmHackz</strong><br><a href="https://omhackz.top">Website</a><br><a href="/landing#developers">Developers</a></div>
+    </div>
+  </footer>
+  <script type="module" src="/js/landing.js"></script>
+</body>
+</html>

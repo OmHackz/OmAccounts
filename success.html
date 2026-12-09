@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#6366f1">
+  <meta name="description" content="OmAccounts sign-in successful.">
+  <title>You're signed in - OmAccounts</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="success-shell">
+    <section class="success-card glass-card">
+      <div class="check-wrap">
+        <svg class="check-svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-label="Success">
+          <circle cx="36" cy="36" r="32"></circle>
+          <path d="M22 37l9 9 19-21"></path>
+        </svg>
+      </div>
+      <h1 id="success-heading">Welcome back!</h1>
+      <p class="muted" id="success-subtext">Taking you to your dashboard...</p>
+      <div class="progress-track" aria-label="Redirect progress"><span id="redirect-progress"></span></div>
+      <button class="btn btn-primary" id="continue-now" type="button">Continue now</button>
+    </section>
+  </main>
+  <script type="module" src="/js/success.js"></script>
+</body>
+</html>

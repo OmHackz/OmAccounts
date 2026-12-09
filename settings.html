@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="auth-pending">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#6366f1">
+  <meta name="description" content="Manage your OmAccounts settings.">
+  <title>Settings - OmAccounts</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="dashboard-main">
+    <div class="dashboard-top"><div><h1>Settings</h1><p class="muted">Manage your profile and security.</p></div><div><button class="theme-slider" type="button" role="switch" aria-checked="false" aria-label="Dark mode" data-theme-switch><i class="fa-solid fa-sun" aria-hidden="true"></i><i class="fa-solid fa-moon" aria-hidden="true"></i><span class="theme-knob" aria-hidden="true"></span></button><a class="btn btn-ghost" href="/dashboard">Back to dashboard</a></div></div>
+    <div class="settings-layout">
+      <nav class="settings-anchors" aria-label="Settings sections"><a href="#profile">Profile</a><a href="#security">Security</a><a href="#danger">Danger zone</a></nav>
+      <div>
+        <section class="card settings-card" id="profile">
+          <h2>Profile</h2>
+          <form id="profile-form" novalidate>
+            <div class="field"><label for="displayName">Display name</label><div class="input-wrap"><i class="input-icon fa-solid fa-user"></i><input id="displayName" maxlength="30" aria-describedby="displayName-error"></div><div class="field-error" id="displayName-error"></div></div>
+            <div class="field"><label for="bio">Bio</label><div class="input-wrap"><textarea id="bio" maxlength="160" aria-describedby="bio-error"></textarea></div><small class="muted" id="bio-count">0 / 160</small><div class="field-error" id="bio-error"></div></div>
+            <fieldset><legend>Avatar color</legend><div class="color-swatches" id="color-swatches"></div></fieldset>
+            <button class="btn btn-primary" id="profile-submit" type="submit">Save profile</button>
+          </form>
+        </section>
+        <section class="card settings-card" id="security">
+          <h2>Change password</h2>
+          <form id="password-form" novalidate>
+            <div class="field"><label for="currentPassword">Current password</label><div class="input-wrap"><i class="input-icon fa-solid fa-lock"></i><input id="currentPassword" type="password" autocomplete="current-password" aria-describedby="currentPassword-error"><button class="input-control password-eye" type="button" aria-label="Show password"><i class="fa-solid fa-eye"></i></button></div><div class="field-error" id="currentPassword-error"></div></div>
+            <div class="field"><label for="newPassword">New password</label><div class="input-wrap"><i class="input-icon fa-solid fa-lock"></i><input id="newPassword" type="password" autocomplete="new-password" aria-describedby="newPassword-error"><button class="input-control password-eye" type="button" aria-label="Show password"><i class="fa-solid fa-eye"></i></button></div><div class="password-strength" id="password-strength" data-score="0"><span></span><span></span><span></span><span></span></div><div class="field-error" id="newPassword-error"></div></div>
+            <div class="field"><label for="confirmPassword">Confirm new password</label><div class="input-wrap"><i class="input-icon fa-solid fa-lock"></i><input id="confirmPassword" type="password" autocomplete="new-password" aria-describedby="confirmPassword-error"></div><div class="field-error" id="confirmPassword-error"></div></div>
+            <button class="btn btn-primary" id="password-submit" type="submit">Change password</button>
+          </form>
+        </section>
+        <section class="card settings-card danger-zone" id="danger">
+          <h2>Danger zone</h2>
+          <button class="btn btn-ghost" id="logout-button" type="button"><i class="fa-solid fa-right-from-bracket"></i> Log out</button>
+          <button class="btn btn-danger" id="delete-open" type="button"><i class="fa-solid fa-trash"></i> Delete account</button>
+        </section>
+      </div>
+    </div>
+  </main>
+  <dialog id="delete-dialog" aria-labelledby="delete-title">
+    <h2 id="delete-title">Delete your account?</h2>
+    <p>This permanently removes your profile and account.</p>
+    <form id="delete-form" novalidate>
+      <div class="field"><label for="delete-password">Password</label><div class="input-wrap"><input id="delete-password" type="password" autocomplete="current-password" aria-describedby="delete-password-error"></div><div class="field-error" id="delete-password-error"></div></div>
+      <div class="field"><label for="delete-username">Type your username</label><div class="input-wrap"><input id="delete-username" autocomplete="off" aria-describedby="delete-username-error"></div><div class="field-error" id="delete-username-error"></div></div>
+      <button class="btn btn-danger" id="delete-submit" type="submit" disabled>Delete account</button>
+      <button class="btn btn-ghost" id="delete-cancel" type="button">Cancel</button>
+    </form>
+  </dialog>
+  <script type="module" src="/js/settings.js"></script>
+</body>
+</html>
